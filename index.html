@@ -20,7 +20,7 @@
   -->
   <title>Botanara — Kit BIOAQUA Ceramide</title>
   <meta name="description" content="Tu rutina completa para la piel, en 3 pasos. Kit BIOAQUA Ceramide: limpiador, tónico y sérum. $79.900, envío gratis a toda Colombia. Pedidos por WhatsApp.">
-  <meta name="theme-color" content="#1F4FA8">
+  <meta name="theme-color" content="#80904C">
   <meta name="color-scheme" content="light">
 
   <meta property="og:type" content="website">
@@ -33,7 +33,7 @@
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Kit BIOAQUA Ceramide: limpiador, tónico y sérum">
+  <meta property="og:image:alt" content="Botanara — Kit BIOAQUA Ceramide: limpiador, tónico y sérum">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Kit BIOAQUA Ceramide — $79.900 · Envío GRATIS">
   <meta name="twitter:description" content="Tu rutina completa para la piel, en 3 pasos. Pedidos por WhatsApp, con envío gratis a toda Colombia.">
@@ -45,28 +45,27 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <style>
     :root {
-      --blue: #1F4FA8;
-      --blue-dark: #163A7C;
-      --blue-deep: #0E274F;
-      --gold: #C4A35A;
-      --gold-soft: #E8D5A3;
-      --cream: #F6F3EE;
-      --cream-2: #EFEBE3;
-      --ink: #1C1B19;
-      --muted: #5F5A53;
-      --line: #E2DCD2;
+      --olive: #80904C;
+      --olive-dark: #5E6B38;
+      --olive-deep: #3F4A24;
+      --olive-soft: #E8EDD8;
+      --cream: #F6F4EE;
+      --cream-2: #EEEBE3;
+      --ink: #343434;
+      --muted: #6B6B6B;
+      --line: #E3DFD6;
       --white: #ffffff;
       --wa: #25D366;
       --wa-dark: #1DA851;
-      --shadow: 0 16px 40px rgba(14, 39, 79, 0.10);
-      --shadow-sm: 0 8px 24px rgba(14, 39, 79, 0.08);
-      --radius: 18px;
-      --header-h: 64px;
-      --font: "Poppins", "Segoe UI", Roboto, sans-serif;
+      --shadow: 0 16px 40px rgba(52, 52, 52, 0.08);
+      --shadow-sm: 0 8px 24px rgba(52, 52, 52, 0.06);
+      --radius: 16px;
+      --header-h: 68px;
+      --font: "Montserrat", "Segoe UI", Roboto, sans-serif;
       --space: 20px;
       --max: 1120px;
     }
@@ -86,8 +85,8 @@
       padding-bottom: calc(88px + env(safe-area-inset-bottom));
     }
     img { max-width: 100%; height: auto; display: block; }
-    a { color: var(--blue); text-decoration: none; }
-    a:hover { color: var(--blue-dark); }
+    a { color: var(--olive-dark); text-decoration: none; }
+    a:hover { color: var(--olive-deep); }
     button { font-family: inherit; }
 
     .wrap {
@@ -101,11 +100,11 @@
       top: 0;
       z-index: 40;
       height: var(--header-h);
-      background: rgba(246, 243, 238, 0.92);
+      background: rgba(246, 244, 238, 0.94);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
+      border-top: 2px solid var(--olive);
       border-bottom: 1px solid var(--line);
-      box-shadow: 0 1px 0 rgba(196, 163, 90, 0.35);
     }
     .header .wrap {
       height: 100%;
@@ -118,66 +117,73 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      color: var(--blue-deep);
-      letter-spacing: 0.22em;
-      font-weight: 600;
-      font-size: 0.95rem;
-      text-transform: uppercase;
+      color: var(--ink);
+      min-width: 0;
     }
-    .brand:hover { color: var(--blue); }
+    .brand:hover { opacity: 0.85; }
     .brand-mark {
-      width: 28px;
-      height: 28px;
+      height: 38px;
+      width: auto;
+      flex: none;
+    }
+    .brand-wordmark {
+      height: 22px;
+      width: auto;
       flex: none;
     }
     .nav {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 4px;
     }
     .nav a {
       color: var(--ink);
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 500;
       padding: 8px 10px;
     }
-    .nav a:hover { color: var(--blue); }
-    .nav .nav-wa {
-      display: none;
-    }
+    .nav a:hover { color: var(--olive-dark); }
+    .nav .nav-wa { display: none; }
 
     /* Hero */
-    .hero {
-      padding: 28px 0 12px;
-    }
+    .hero { padding: 28px 0 16px; }
     .hero-grid {
       display: grid;
       gap: 28px;
       align-items: center;
     }
+    .hero-ornament {
+      width: 64px;
+      margin: 0 0 14px;
+    }
+    .hero-ornament img {
+      width: 100%;
+      height: auto;
+    }
     .eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      color: var(--gold);
-      font-weight: 600;
+      color: var(--olive);
+      font-weight: 500;
       font-size: 0.72rem;
-      letter-spacing: 0.16em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
       margin: 0 0 12px;
     }
     .eyebrow::before {
       content: "";
-      width: 22px;
-      height: 1.5px;
-      background: var(--gold);
+      width: 18px;
+      height: 1px;
+      background: var(--olive);
     }
+    .hero .eyebrow::before { display: none; }
     .hero h1 {
       margin: 0 0 14px;
-      font-size: clamp(1.7rem, 6vw, 2.55rem);
+      font-size: clamp(1.7rem, 6vw, 2.5rem);
       line-height: 1.18;
       font-weight: 600;
-      color: var(--blue-deep);
+      color: var(--ink);
       letter-spacing: -0.02em;
     }
     .lead {
@@ -196,7 +202,7 @@
     .price {
       font-size: 2rem;
       font-weight: 600;
-      color: var(--blue);
+      color: var(--olive);
       letter-spacing: -0.02em;
       line-height: 1;
     }
@@ -210,9 +216,9 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      border: 1px solid var(--gold);
-      color: #8A6E2F;
-      background: #FFF9EE;
+      border: 1px solid var(--olive);
+      color: var(--olive-dark);
+      background: var(--olive-soft);
       font-size: 0.75rem;
       font-weight: 600;
       letter-spacing: 0.04em;
@@ -255,24 +261,24 @@
       border: 1px solid transparent;
       cursor: pointer;
       text-decoration: none !important;
-      transition: background 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+      transition: background 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
     }
     .btn svg { width: 18px; height: 18px; flex: none; }
     .btn-primary {
-      background: var(--blue);
+      background: var(--olive);
       color: var(--white) !important;
-      box-shadow: 0 8px 20px rgba(31, 79, 168, 0.28);
+      box-shadow: 0 8px 20px rgba(128, 144, 76, 0.28);
     }
-    .btn-primary:hover { background: var(--blue-dark); color: var(--white) !important; }
+    .btn-primary:hover { background: var(--olive-dark); color: var(--white) !important; }
     .btn-gold {
       background: var(--white);
-      color: var(--blue-deep) !important;
+      color: var(--ink) !important;
       border-color: var(--line);
     }
-    .btn-gold:hover { border-color: var(--gold); color: var(--blue) !important; }
+    .btn-gold:hover { border-color: var(--olive); color: var(--olive-dark) !important; }
     .btn:active { transform: translateY(1px); }
     .btn:focus-visible, a:focus-visible, button:focus-visible {
-      outline: 3px solid var(--gold-soft);
+      outline: 3px solid var(--olive-soft);
       outline-offset: 2px;
     }
 
@@ -288,7 +294,7 @@
       margin: 0;
       font-size: 1.45rem;
       font-weight: 600;
-      color: var(--blue-deep);
+      color: var(--ink);
       letter-spacing: -0.02em;
     }
     .section-head p {
@@ -353,7 +359,7 @@
       margin: 0;
       font-size: 1.05rem;
       font-weight: 600;
-      color: var(--blue-deep);
+      color: var(--ink);
     }
     .card-body .tagline {
       margin: 0;
@@ -368,15 +374,35 @@
       justify-content: space-between;
       gap: 10px;
       font-weight: 600;
-      color: var(--blue);
+      color: var(--olive);
       font-size: 1.15rem;
     }
     .card-price span {
       font-size: 0.72rem;
       letter-spacing: 0.04em;
       text-transform: uppercase;
-      color: #8A6E2F;
+      color: var(--olive-dark);
       font-weight: 600;
+    }
+
+    /* Leaf divider (official mark, not redrawn) */
+    .leaf-rule {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      padding: 8px 0 4px;
+    }
+    .leaf-rule span {
+      display: block;
+      width: 64px;
+      height: 1px;
+      background: var(--olive);
+      opacity: 0.45;
+    }
+    .leaf-rule img {
+      width: 28px;
+      height: auto;
     }
 
     /* Detail */
@@ -416,7 +442,7 @@
     }
     .thumbs button[aria-current="true"],
     .thumbs button:hover {
-      border-color: var(--blue);
+      border-color: var(--olive);
     }
     .thumbs img {
       width: 100%;
@@ -427,7 +453,7 @@
       margin: 0 0 8px;
       font-size: 1.6rem;
       line-height: 1.2;
-      color: var(--blue-deep);
+      color: var(--ink);
       font-weight: 600;
     }
     .detail-copy .desc {
@@ -454,11 +480,11 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      background: var(--blue);
+      background: var(--olive);
       color: var(--white);
       font-weight: 600;
       font-size: 0.9rem;
-      box-shadow: 0 0 0 3px var(--gold-soft);
+      box-shadow: 0 0 0 3px var(--olive-soft);
     }
     .steps h3 {
       margin: 0 0 2px;
@@ -483,9 +509,11 @@
 
     /* Benefits */
     .benefits {
-      background: var(--blue-deep);
-      color: var(--white);
-      padding: 32px 0;
+      background: var(--olive-soft);
+      color: var(--ink);
+      padding: 36px 0;
+      border-top: 1px solid #D5DCC4;
+      border-bottom: 1px solid #D5DCC4;
     }
     .benefits-grid {
       display: grid;
@@ -504,9 +532,9 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      background: rgba(255,255,255,0.08);
-      border: 1px solid var(--gold);
-      color: var(--gold-soft);
+      background: var(--white);
+      border: 1px solid var(--olive);
+      color: var(--olive);
     }
     .benefit-icon svg { width: 20px; height: 20px; }
     .benefit h3 {
@@ -516,30 +544,32 @@
     }
     .benefit p {
       margin: 0;
-      color: rgba(255,255,255,0.78);
+      color: var(--muted);
       font-size: 0.9rem;
     }
 
     /* Footer */
     .footer {
-      padding: 28px 0 12px;
+      padding: 36px 0 16px;
       color: var(--muted);
       font-size: 0.88rem;
     }
     .footer .wrap {
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 14px;
       text-align: center;
+      align-items: center;
     }
-    .footer .store-name {
-      color: var(--blue-deep);
-      font-weight: 600;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      font-size: 0.85rem;
+    .footer-brand {
+      display: block;
     }
-    .footer a { color: var(--blue); }
+    .footer-logo {
+      width: 148px;
+      height: auto;
+    }
+    .footer a { color: var(--olive-dark); }
+    .footer a:hover { color: var(--olive-deep); }
 
     /* Floating WhatsApp */
     .wa-float {
@@ -588,19 +618,22 @@
     }
 
     @media (min-width: 720px) {
-      :root { --header-h: 72px; --space: 32px; }
+      :root { --header-h: 76px; --space: 32px; }
       body { padding-bottom: 0; }
+      .brand-mark { height: 42px; }
+      .brand-wordmark { height: 26px; }
       .nav .nav-wa {
         display: inline-flex;
         margin-left: 6px;
-        background: var(--blue);
+        background: var(--olive);
         color: var(--white) !important;
         border-radius: 999px;
         padding: 8px 14px;
         font-size: 0.85rem;
       }
-      .nav .nav-wa:hover { background: var(--blue-dark); }
+      .nav .nav-wa:hover { background: var(--olive-dark); }
       .hero { padding: 48px 0 28px; }
+      .hero-ornament { width: 76px; margin-bottom: 18px; }
       .hero-grid {
         grid-template-columns: 1fr 1.05fr;
         gap: 48px;
@@ -622,7 +655,7 @@
         flex-direction: row;
         justify-content: space-between;
         text-align: left;
-        align-items: center;
+        align-items: flex-end;
       }
     }
 
@@ -703,8 +736,8 @@
   <header class="header">
     <div class="wrap">
       <a class="brand" href="#inicio" aria-label="Botanara, ir al inicio">
-        <img class="brand-mark" src="assets/icon-192.png" width="28" height="28" alt="">
-        <span class="store-name">Botanara</span>
+        <img class="brand-mark" src="assets/logo-mark.png" width="36" height="40" alt="">
+        <img class="brand-wordmark" src="assets/logo-wordmark.png" width="139" height="26" alt="Botanara">
       </a>
       <nav class="nav" aria-label="Principal">
         <a href="#catalogo">Catálogo</a>
@@ -722,6 +755,9 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div>
+          <div class="hero-ornament">
+            <img src="assets/logo-mark.png" alt="" width="76" height="85">
+          </div>
           <p class="eyebrow">Cuidado de la piel</p>
           <h1 id="hero-title">Tu rutina completa para la piel, en 3 pasos.</h1>
           <p class="lead">El Kit BIOAQUA Ceramide reúne un limpiador, un tónico y un sérum para tu cuidado diario. Un solo kit, con envío gratis a toda Colombia.</p>
@@ -771,6 +807,12 @@
         </div>
       </div>
     </section>
+
+    <div class="leaf-rule wrap" aria-hidden="true">
+      <span></span>
+      <img src="assets/logo-mark.png" alt="" width="28" height="31">
+      <span></span>
+    </div>
 
     <section id="kit-bioaqua-ceramide" class="detail" aria-labelledby="detail-title">
       <div class="wrap detail-grid">
@@ -872,7 +914,9 @@
   <footer class="footer">
     <div class="wrap">
       <div>
-        <div class="store-name">Botanara</div>
+        <a class="footer-brand" href="#inicio" aria-label="Botanara, ir al inicio">
+          <img class="footer-logo" src="assets/logo-full.png" alt="Botanara" width="148" height="137">
+        </a>
         <div>Colombia · Pedidos por WhatsApp</div>
       </div>
       <div>
@@ -888,11 +932,12 @@
 
   <script>
     (function () {
-      document.querySelectorAll(".store-name").forEach(function (el) {
-        el.textContent = STORE_NAME;
+      document.querySelectorAll(".brand, .footer-brand").forEach(function (el) {
+        el.setAttribute("aria-label", STORE_NAME + ", ir al inicio");
       });
-      const brand = document.querySelector(".brand");
-      if (brand) brand.setAttribute("aria-label", STORE_NAME + ", ir al inicio");
+      document.querySelectorAll(".brand-wordmark, .footer-logo").forEach(function (el) {
+        el.alt = STORE_NAME;
+      });
 
       document.querySelectorAll("[data-wa]").forEach(function (el) {
         const productId = el.getAttribute("data-product");
