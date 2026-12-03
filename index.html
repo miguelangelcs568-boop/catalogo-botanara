@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!--
+    ============================================================
+    CONFIGURACIÓN DEL CATÁLOGO
+    Lo que más vas a cambiar está en el bloque <script> de
+    CONFIGURACIÓN, al inicio del cuerpo de esta página:
+      - STORE_NAME        → nombre de la tienda (ahora: Botanara)
+      - WHATSAPP_NUMBER   → número con código de país, sin + ni espacios
+    Para agregar productos, duplica un objeto dentro de PRODUCTS.
+    ============================================================
+    VISTA PREVIA EN WHATSAPP (Open Graph):
+    Las URLs de og:url y og:image ya apuntan a la dirección pública:
+      https://miguelangelcs568-boop.github.io/catalogo-botanara/
+      https://miguelangelcs568-boop.github.io/catalogo-botanara/assets/og-image.jpg
+    ============================================================
+  -->
+  <title>Botanara — Kit BIOAQUA Ceramide</title>
+  <meta name="description" content="Tu rutina completa para la piel, en 3 pasos. Kit BIOAQUA Ceramide: limpiador, tónico y sérum. $79.900, envío gratis a toda Colombia. Pedidos por WhatsApp.">
+  <meta name="theme-color" content="#1F4FA8">
+  <meta name="color-scheme" content="light">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="Botanara">
+  <meta property="og:title" content="Kit BIOAQUA Ceramide — $79.900 · Envío GRATIS">
+  <meta property="og:description" content="Tu rutina completa para la piel, en 3 pasos. Pedidos por WhatsApp, con envío gratis a toda Colombia.">
+  <meta property="og:url" content="https://miguelangelcs568-boop.github.io/catalogo-botanara/">
+  <meta property="og:image" content="https://miguelangelcs568-boop.github.io/catalogo-botanara/assets/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kit BIOAQUA Ceramide: limpiador, tónico y sérum">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kit BIOAQUA Ceramide — $79.900 · Envío GRATIS">
+  <meta name="twitter:description" content="Tu rutina completa para la piel, en 3 pasos. Pedidos por WhatsApp, con envío gratis a toda Colombia.">
+  <meta name="twitter:image" content="https://miguelangelcs568-boop.github.io/catalogo-botanara/assets/og-image.jpg">
+
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --blue: #1F4FA8;
+      --blue-dark: #163A7C;
+      --blue-deep: #0E274F;
+      --gold: #C4A35A;
+      --gold-soft: #E8D5A3;
+      --cream: #F6F3EE;
+      --cream-2: #EFEBE3;
+      --ink: #1C1B19;
+      --muted: #5F5A53;
+      --line: #E2DCD2;
+      --white: #ffffff;
+      --wa: #25D366;
+      --wa-dark: #1DA851;
+      --shadow: 0 16px 40px rgba(14, 39, 79, 0.10);
+      --shadow-sm: 0 8px 24px rgba(14, 39, 79, 0.08);
+      --radius: 18px;
+      --header-h: 64px;
+      --font: "Poppins", "Segoe UI", Roboto, sans-serif;
+      --space: 20px;
+      --max: 1120px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.55;
+      font-size: 16px;
+      padding-bottom: calc(88px + env(safe-area-inset-bottom));
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { color: var(--blue-dark); }
+    button { font-family: inherit; }
+
+    .wrap {
+      width: min(var(--max), calc(100% - 2 * var(--space)));
+      margin-inline: auto;
+    }
+
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      height: var(--header-h);
+      background: rgba(246, 243, 238, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 1px 0 rgba(196, 163, 90, 0.35);
+    }
+    .header .wrap {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--blue-deep);
+      letter-spacing: 0.22em;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+    }
+    .brand:hover { color: var(--blue); }
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      flex: none;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav a {
+      color: var(--ink);
+      font-size: 0.9rem;
+      font-weight: 500;
+      padding: 8px 10px;
+    }
+    .nav a:hover { color: var(--blue); }
+    .nav .nav-wa {
+      display: none;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 28px 0 12px;
+    }
+    .hero-grid {
+      display: grid;
+      gap: 28px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--gold);
+      font-weight: 600;
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin: 0 0 12px;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 22px;
+      height: 1.5px;
+      background: var(--gold);
+    }
+    .hero h1 {
+      margin: 0 0 14px;
+      font-size: clamp(1.7rem, 6vw, 2.55rem);
+      line-height: 1.18;
+      font-weight: 600;
+      color: var(--blue-deep);
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 1.02rem;
+      max-width: 38rem;
+    }
+    .price-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 12px 16px;
+      margin-bottom: 22px;
+    }
+    .price {
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--blue);
+      letter-spacing: -0.02em;
+      line-height: 1;
+    }
+    .price small {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--muted);
+      margin-left: 4px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid var(--gold);
+      color: #8A6E2F;
+      background: #FFF9EE;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 6px 10px;
+      border-radius: 999px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .hero-photo {
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      border: 1px solid var(--line);
+      padding: 10px;
+    }
+    .hero-photo img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      background: var(--white);
+      border-radius: 10px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      text-decoration: none !important;
+      transition: background 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn svg { width: 18px; height: 18px; flex: none; }
+    .btn-primary {
+      background: var(--blue);
+      color: var(--white) !important;
+      box-shadow: 0 8px 20px rgba(31, 79, 168, 0.28);
+    }
+    .btn-primary:hover { background: var(--blue-dark); color: var(--white) !important; }
+    .btn-gold {
+      background: var(--white);
+      color: var(--blue-deep) !important;
+      border-color: var(--line);
+    }
+    .btn-gold:hover { border-color: var(--gold); color: var(--blue) !important; }
+    .btn:active { transform: translateY(1px); }
+    .btn:focus-visible, a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--gold-soft);
+      outline-offset: 2px;
+    }
+
+    /* Sections */
+    section { padding: 36px 0; }
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 22px;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--blue-deep);
+      letter-spacing: -0.02em;
+    }
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    /* Catalog grid */
+    .catalog {
+      background: var(--white);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    .card {
+      background: var(--cream);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      color: inherit;
+      text-decoration: none;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    a.card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+      color: inherit;
+    }
+    .card-img {
+      background: var(--white);
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 14px 4px;
+    }
+    .card-img img,
+    .card-img picture {
+      width: 100%;
+      height: 100%;
+    }
+    .card-img img {
+      object-fit: contain;
+      background: var(--white);
+    }
+    .card-body {
+      padding: 16px 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+    .card-body h3 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--blue-deep);
+    }
+    .card-body .tagline {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .card-price {
+      margin-top: auto;
+      padding-top: 8px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      font-weight: 600;
+      color: var(--blue);
+      font-size: 1.15rem;
+    }
+    .card-price span {
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #8A6E2F;
+      font-weight: 600;
+    }
+
+    /* Detail */
+    .detail-grid {
+      display: grid;
+      gap: 28px;
+    }
+    .gallery {
+      display: grid;
+      gap: 10px;
+    }
+    .gallery-main {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    .gallery-main img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: contain;
+      background: var(--white);
+    }
+    .thumbs {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(72px, 88px));
+      gap: 8px;
+    }
+    .thumbs button {
+      padding: 0;
+      border: 2px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--white);
+      cursor: pointer;
+    }
+    .thumbs button[aria-current="true"],
+    .thumbs button:hover {
+      border-color: var(--blue);
+    }
+    .thumbs img {
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+    }
+    .detail-copy h2 {
+      margin: 0 0 8px;
+      font-size: 1.6rem;
+      line-height: 1.2;
+      color: var(--blue-deep);
+      font-weight: 600;
+    }
+    .detail-copy .desc {
+      color: var(--muted);
+      margin: 0 0 20px;
+    }
+    .steps {
+      list-style: none;
+      margin: 0 0 24px;
+      padding: 0;
+      display: grid;
+      gap: 14px;
+    }
+    .steps li {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: 12px;
+      align-items: start;
+    }
+    .step-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--blue);
+      color: var(--white);
+      font-weight: 600;
+      font-size: 0.9rem;
+      box-shadow: 0 0 0 3px var(--gold-soft);
+    }
+    .steps h3 {
+      margin: 0 0 2px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .steps p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .meta-list {
+      margin: 0 0 22px;
+      padding: 12px 0 0;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    .meta-list div { margin: 4px 0; }
+    .meta-list strong { color: var(--ink); font-weight: 500; }
+
+    /* Benefits */
+    .benefits {
+      background: var(--blue-deep);
+      color: var(--white);
+      padding: 32px 0;
+    }
+    .benefits-grid {
+      display: grid;
+      gap: 18px;
+    }
+    .benefit {
+      display: grid;
+      grid-template-columns: 44px 1fr;
+      gap: 12px;
+      align-items: start;
+    }
+    .benefit-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid var(--gold);
+      color: var(--gold-soft);
+    }
+    .benefit-icon svg { width: 20px; height: 20px; }
+    .benefit h3 {
+      margin: 2px 0 4px;
+      font-size: 0.98rem;
+      font-weight: 600;
+    }
+    .benefit p {
+      margin: 0;
+      color: rgba(255,255,255,0.78);
+      font-size: 0.9rem;
+    }
+
+    /* Footer */
+    .footer {
+      padding: 28px 0 12px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    .footer .wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      text-align: center;
+    }
+    .footer .store-name {
+      color: var(--blue-deep);
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+    }
+    .footer a { color: var(--blue); }
+
+    /* Floating WhatsApp */
+    .wa-float {
+      position: fixed;
+      right: max(16px, env(safe-area-inset-right));
+      bottom: max(16px, env(safe-area-inset-bottom));
+      z-index: 50;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--wa);
+      color: var(--white) !important;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 24px rgba(37, 211, 102, 0.45);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .wa-float:hover { background: var(--wa-dark); color: var(--white) !important; transform: scale(1.05); }
+    .wa-float svg { width: 30px; height: 30px; }
+    .wa-float span {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      border: 0;
+    }
+
+    noscript .noscript {
+      background: #fff3cd;
+      color: #5c4a00;
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 0.9rem;
+    }
+
+    @media (min-width: 720px) {
+      :root { --header-h: 72px; --space: 32px; }
+      body { padding-bottom: 0; }
+      .nav .nav-wa {
+        display: inline-flex;
+        margin-left: 6px;
+        background: var(--blue);
+        color: var(--white) !important;
+        border-radius: 999px;
+        padding: 8px 14px;
+        font-size: 0.85rem;
+      }
+      .nav .nav-wa:hover { background: var(--blue-dark); }
+      .hero { padding: 48px 0 28px; }
+      .hero-grid {
+        grid-template-columns: 1fr 1.05fr;
+        gap: 48px;
+      }
+      .grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 340px));
+        justify-content: start;
+      }
+      .detail-grid {
+        grid-template-columns: 1.05fr 1fr;
+        gap: 48px;
+        align-items: start;
+      }
+      .benefits-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+      }
+      .footer .wrap {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+        align-items: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .card, .btn, .wa-float { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <script>
+    /* ========================================================
+       CONFIGURACIÓN — cambia estos valores
+       ======================================================== */
+    const STORE_NAME = "Botanara";
+
+    // Número de WhatsApp con código de país (Colombia: 57),
+    // sin el signo +, sin espacios ni guiones.
+    const WHATSAPP_NUMBER = "573226281962";
+
+    // Mensaje que se abre ya escrito en el chat de WhatsApp.
+    // Puedes ajustarlo; cada producto también puede tener el suyo.
+    const WHATSAPP_DEFAULT_TEXT = "Hola, vi el catálogo de Botanara y me interesa el Kit BIOAQUA Ceramide por $79.900. Quiero hacer un pedido.";
+
+    /* Cómo agregar otro producto: copia el objeto de abajo
+       (las llaves { ... }) y pégalo después de la coma,
+       dentro de este arreglo. Usa fotos en la carpeta assets. */
+    const PRODUCTS = [
+      {
+        id: "kit-bioaqua-ceramide",
+        name: "Kit BIOAQUA Ceramide",
+        tagline: "Rutina completa en 3 pasos",
+        price: "$79.900",
+        currency: "COP",
+        shipping: "Envío GRATIS",
+        short: "Limpiador, tónico y sérum para tu cuidado diario.",
+        description: "El Kit BIOAQUA Ceramide reúne tres productos para acompañar tu rutina de la mañana o de la noche: un limpiador, un tónico y un sérum. Pedidos por WhatsApp, con envío gratis a toda Colombia.",
+        images: [
+          { src: "assets/kit", alt: "Kit BIOAQUA Ceramide: limpiador, tónico y sérum, juntos" },
+          { src: "assets/boxes", alt: "Cajas del Kit BIOAQUA Ceramide: limpiador, sérum y tónico" }
+        ],
+        steps: [
+          {
+            title: "Limpiador con ácido salicílico",
+            text: "Limpia el rostro con suavidad y deja la piel fresca, lista para el resto de tu rutina. Presentación de 100 g."
+          },
+          {
+            title: "Tónico con ácido hialurónico",
+            text: "Aporta una hidratación ligera y prepara tu piel para el sérum. Presentación de 120 ml."
+          },
+          {
+            title: "Sérum con ceramidas",
+            text: "Cierra los tres pasos y deja la piel suave y confortable. Presentación de 40 ml."
+          }
+        ],
+        includes: "Limpiador 100 g, tónico 120 ml y sérum 40 ml.",
+        waText: "Hola, vi el catálogo de Botanara y me interesa el Kit BIOAQUA Ceramide por $79.900. Quiero hacer un pedido."
+      }
+    ];
+    /* ======================================================== */
+
+    function waUrl(text) {
+      const message = text || WHATSAPP_DEFAULT_TEXT;
+      return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
+    }
+
+    function picture(src, alt, extraClass) {
+      const cls = extraClass ? ' class="' + extraClass + '"' : "";
+      return (
+        '<picture>' +
+          '<source type="image/webp" srcset="' + src + '.webp">' +
+          '<img src="' + src + '.jpg" alt="' + alt.replace(/"/g, "&quot;") + '"' + cls + ' width="1200" height="840" loading="lazy">' +
+        '</picture>'
+      );
+    }
+  </script>
+
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="#inicio" aria-label="Botanara, ir al inicio">
+        <img class="brand-mark" src="assets/icon-192.png" width="28" height="28" alt="">
+        <span class="store-name">Botanara</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#kit-bioaqua-ceramide">El kit</a>
+        <a class="nav-wa" data-wa href="https://wa.me/573226281962?text=Hola%2C%20vi%20el%20cat%C3%A1logo%20de%20Botanara%20y%20me%20interesa%20el%20Kit%20BIOAQUA%20Ceramide%20por%20%2479.900.%20Quiero%20hacer%20un%20pedido.">Pedir por WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <noscript>
+    <div class="noscript">Para ver el catálogo completo, activa JavaScript en tu navegador. También puedes escribirnos por WhatsApp al 322 628 1962.</div>
+  </noscript>
+
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Cuidado de la piel</p>
+          <h1 id="hero-title">Tu rutina completa para la piel, en 3 pasos.</h1>
+          <p class="lead">El Kit BIOAQUA Ceramide reúne un limpiador, un tónico y un sérum para tu cuidado diario. Un solo kit, con envío gratis a toda Colombia.</p>
+          <div class="price-row">
+            <div class="price">$79.900<small>COP</small></div>
+            <span class="badge">Envío GRATIS a toda Colombia</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" data-wa href="https://wa.me/573226281962?text=Hola%2C%20vi%20el%20cat%C3%A1logo%20de%20Botanara%20y%20me%20interesa%20el%20Kit%20BIOAQUA%20Ceramide%20por%20%2479.900.%20Quiero%20hacer%20un%20pedido.">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.34 4.95L2 22l5.27-1.38a9.9 9.9 0 0 0 4.77 1.21h.01c5.46 0 9.91-4.45 9.91-9.91a9.83 9.83 0 0 0-2.91-6.99zm-7 15.24a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.13.82.84-3.05-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.24-8.25 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.15.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74 1.49.64 1.9.7 2.58.59.42-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
+              Pedir por WhatsApp
+            </a>
+            <a class="btn btn-gold" href="#kit-bioaqua-ceramide">Ver el kit</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <picture>
+            <source type="image/webp" srcset="assets/kit.webp">
+            <img src="assets/kit.jpg" alt="Kit BIOAQUA Ceramide: limpiador, tónico y sérum" width="1200" height="840">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalogo" aria-labelledby="catalogo-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Catálogo</p>
+          <h2 id="catalogo-title">Nuestros productos</h2>
+          <p>Elige un producto y escríbenos por WhatsApp para hacer tu pedido.</p>
+        </div>
+        <div class="grid" id="catalog-grid">
+          <!-- Las tarjetas se generan desde el arreglo PRODUCTS. -->
+          <article class="card">
+            <div class="card-img">
+              <picture>
+                <source type="image/webp" srcset="assets/kit.webp">
+                <img src="assets/kit.jpg" alt="Kit BIOAQUA Ceramide: limpiador, tónico y sérum" width="1200" height="840">
+              </picture>
+            </div>
+            <div class="card-body">
+              <h3>Kit BIOAQUA Ceramide</h3>
+              <p class="tagline">Rutina completa en 3 pasos. Limpiador, tónico y sérum para tu cuidado diario.</p>
+              <div class="card-price">$79.900 <span>Envío GRATIS</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="kit-bioaqua-ceramide" class="detail" aria-labelledby="detail-title">
+      <div class="wrap detail-grid">
+        <div class="gallery" id="gallery">
+          <div class="gallery-main">
+            <picture>
+              <source type="image/webp" srcset="assets/kit.webp">
+              <img id="gallery-image" src="assets/kit.jpg" alt="Kit BIOAQUA Ceramide: limpiador, tónico y sérum, juntos" width="1200" height="840">
+            </picture>
+          </div>
+          <div class="thumbs" id="gallery-thumbs" role="list">
+            <button type="button" aria-current="true" aria-label="Ver foto del kit completo" data-src="assets/kit" data-alt="Kit BIOAQUA Ceramide: limpiador, tónico y sérum, juntos">
+              <img src="assets/kit.jpg" alt="" width="88" height="88">
+            </button>
+            <button type="button" aria-label="Ver foto de las cajas del kit" data-src="assets/boxes" data-alt="Cajas del Kit BIOAQUA Ceramide: limpiador, sérum y tónico">
+              <img src="assets/boxes.jpg" alt="" width="88" height="88">
+            </button>
+          </div>
+        </div>
+        <div class="detail-copy">
+          <p class="eyebrow">Kit de 3 pasos</p>
+          <h2 id="detail-title">Kit BIOAQUA Ceramide</h2>
+          <div class="price-row">
+            <div class="price">$79.900<small>COP</small></div>
+            <span class="badge">Envío GRATIS a toda Colombia</span>
+          </div>
+          <p class="desc">El Kit BIOAQUA Ceramide reúne tres productos para acompañar tu rutina de la mañana o de la noche: un limpiador, un tónico y un sérum. Pedidos por WhatsApp, con envío gratis a toda Colombia.</p>
+          <ol class="steps">
+            <li>
+              <span class="step-num" aria-hidden="true">1</span>
+              <div>
+                <h3>Limpiador con ácido salicílico</h3>
+                <p>Limpia el rostro con suavidad y deja la piel fresca, lista para el resto de tu rutina. Presentación de 100 g.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num" aria-hidden="true">2</span>
+              <div>
+                <h3>Tónico con ácido hialurónico</h3>
+                <p>Aporta una hidratación ligera y prepara tu piel para el sérum. Presentación de 120 ml.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num" aria-hidden="true">3</span>
+              <div>
+                <h3>Sérum con ceramidas</h3>
+                <p>Cierra los tres pasos y deja la piel suave y confortable. Presentación de 40 ml.</p>
+              </div>
+            </li>
+          </ol>
+          <div class="meta-list">
+            <div><strong>Incluye:</strong> limpiador 100 g, tónico 120 ml y sérum 40 ml.</div>
+            <div><strong>Pedidos:</strong> por WhatsApp, con envío gratis a toda Colombia.</div>
+          </div>
+          <a class="btn btn-primary" data-wa href="https://wa.me/573226281962?text=Hola%2C%20vi%20el%20cat%C3%A1logo%20de%20Botanara%20y%20me%20interesa%20el%20Kit%20BIOAQUA%20Ceramide%20por%20%2479.900.%20Quiero%20hacer%20un%20pedido.">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.34 4.95L2 22l5.27-1.38a9.9 9.9 0 0 0 4.77 1.21h.01c5.46 0 9.91-4.45 9.91-9.91a9.83 9.83 0 0 0-2.91-6.99zm-7 15.24a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.13.82.84-3.05-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.24-8.25 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.15.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74 1.49.64 1.9.7 2.58.59.42-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
+            Pedir por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-labelledby="benefits-title">
+      <div class="wrap">
+        <h2 id="benefits-title" class="sr-only">Por qué pedir aquí</h2>
+        <div class="benefits-grid">
+          <article class="benefit">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M3 10h18M7 7V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/></svg>
+            </div>
+            <div>
+              <h3>Envío GRATIS a toda Colombia</h3>
+              <p>Recibe tu kit en cualquier ciudad del país, sin costo de envío.</p>
+            </div>
+          </article>
+          <article class="benefit">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.34 4.95L2 22l5.27-1.38a9.9 9.9 0 0 0 4.77 1.21h.01c5.46 0 9.91-4.45 9.91-9.91a9.83 9.83 0 0 0-2.91-6.99zm-7 15.24a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.13.82.84-3.05-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.24-8.25 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.15.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74 1.49.64 1.9.7 2.58.59.42-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
+            </div>
+            <div>
+              <h3>Pedidos por WhatsApp</h3>
+              <p>Escríbenos y te atendemos de forma directa, clara y cercana.</p>
+            </div>
+          </article>
+          <article class="benefit">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7z"/><path d="M8 7V5a4 4 0 0 1 8 0v2"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <div>
+              <h3>Fotos reales del producto</h3>
+              <p>Ves exactamente el kit que llega: limpiador, tónico y sérum.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div>
+        <div class="store-name">Botanara</div>
+        <div>Colombia · Pedidos por WhatsApp</div>
+      </div>
+      <div>
+        <a data-wa href="https://wa.me/573226281962?text=Hola%2C%20vi%20el%20cat%C3%A1logo%20de%20Botanara%20y%20me%20interesa%20el%20Kit%20BIOAQUA%20Ceramide%20por%20%2479.900.%20Quiero%20hacer%20un%20pedido.">Escribir por WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" data-wa href="https://wa.me/573226281962?text=Hola%2C%20vi%20el%20cat%C3%A1logo%20de%20Botanara%20y%20me%20interesa%20el%20Kit%20BIOAQUA%20Ceramide%20por%20%2479.900.%20Quiero%20hacer%20un%20pedido." aria-label="Pedir por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.34 4.95L2 22l5.27-1.38a9.9 9.9 0 0 0 4.77 1.21h.01c5.46 0 9.91-4.45 9.91-9.91a9.83 9.83 0 0 0-2.91-6.99zm-7 15.24a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.13.82.84-3.05-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.24-8.25 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.15.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74 1.49.64 1.9.7 2.58.59.42-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
+    <span>Pedir por WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      document.querySelectorAll(".store-name").forEach(function (el) {
+        el.textContent = STORE_NAME;
+      });
+      const brand = document.querySelector(".brand");
+      if (brand) brand.setAttribute("aria-label", STORE_NAME + ", ir al inicio");
+
+      document.querySelectorAll("[data-wa]").forEach(function (el) {
+        const productId = el.getAttribute("data-product");
+        const product = PRODUCTS.find(function (p) { return p.id === productId; });
+        el.href = waUrl(product ? product.waText : WHATSAPP_DEFAULT_TEXT);
+      });
+
+      const grid = document.getElementById("catalog-grid");
+      if (grid && PRODUCTS.length) {
+        grid.innerHTML = PRODUCTS.map(function (p) {
+          const img = p.images[0];
+          return (
+            '<a class="card" href="#' + p.id + '">' +
+              '<div class="card-img">' + picture(img.src, img.alt) + '</div>' +
+              '<div class="card-body">' +
+                '<h3>' + p.name + '</h3>' +
+                '<p class="tagline">' + p.tagline + ". " + p.short + "</p>" +
+                '<div class="card-price">' + p.price + " <span>" + p.shipping + "</span></div>" +
+              "</div>" +
+            "</a>"
+          );
+        }).join("");
+      }
+
+      const mainImg = document.getElementById("gallery-image");
+      const thumbs = document.getElementById("gallery-thumbs");
+      if (thumbs && mainImg) {
+        thumbs.addEventListener("click", function (event) {
+          const btn = event.target.closest("button[data-src]");
+          if (!btn) return;
+          const src = btn.getAttribute("data-src");
+          const alt = btn.getAttribute("data-alt") || "";
+          const pictureEl = mainImg.closest("picture");
+          const source = pictureEl ? pictureEl.querySelector("source") : null;
+          if (source) source.srcset = src + ".webp";
+          mainImg.src = src + ".jpg";
+          mainImg.alt = alt;
+          thumbs.querySelectorAll("button").forEach(function (b) {
+            b.removeAttribute("aria-current");
+          });
+          btn.setAttribute("aria-current", "true");
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
